@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cloudy" data-theme="dark">
+  <div id="sky" aria-hidden="true"></div>
+
+  <main>
+    <header class="glass">
+      <form id="searchForm">
+        <input id="cityInput" placeholder="Search any city" aria-label="City name" autocomplete="off">
+        <button aria-label="Search">🔍 Search</button>
+      </form>
+      <div class="controls">
+        <button id="locBtn">📍 My Location</button>
+        <button id="unitBtn">Show °F</button>
+        <button id="themeBtn">Light mode</button>
+      </div>
+      <div id="favorites" class="chips"></div>
+      <div id="history" class="chips"></div>
+    </header>
+
+    <p id="message" class="glass" role="alert" hidden></p>
+    <div id="spinner" role="status" aria-label="Loading" hidden></div>
+
+    <div id="content" hidden>
+      <section class="glass hero">
+        <div>
+          <h1 id="place"></h1>
+          <p id="localTime"></p>
+          <button id="favBtn"></button>
+        </div>
+        <div class="now">
+          <img id="icon" alt="">
+          <strong id="temp"></strong>
+          <p id="condition"></p>
+        </div>
+      </section>
+      <section id="details" class="grid"></section>
+      <section class="glass"><h2>Next 24 hours (every 3 hours)</h2><div id="hourly" class="scroll"></div></section>
+      <section class="glass"><h2>5-day forecast</h2><div id="daily"></div></section>
+      <section class="glass"><h2>What to wear and do</h2><p id="clothes"></p><p id="activity"></p></section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
